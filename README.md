@@ -31,7 +31,7 @@ Facts from the UCI pages; everything marked *(check)* is still to be confirmed w
 ## Checklist (from the assignment sheet)
 
 - [ ] All features or a selected subset? Why?
-- [ ] Missing values – how were they handled?
+- [x] Missing values – how were they handled? → No missing values in the dataset 18
 - [ ] Multicollinearity in the linear model?
 - [ ] Histograms of target and features
 - [ ] Encoding and scaling
